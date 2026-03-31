@@ -1,0 +1,1 @@
+Player x has 1 wins and player O has 1 wins.
